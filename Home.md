@@ -22,7 +22,8 @@ Server for the location sharing app [Fimme](https://github.com/michalgerhat/fimm
 * Data is stored in an SQLite database.
 * Passwords are stored hashed using bcrypt.
 * Every message is authenticated using JWT with expiration and refreshing.
-* The database and .env file with tokens are commited for demo purposes. Any production setting should use its own files that are not published anywhere.
+
+The database and .env file with tokens are commited for demo purposes. Any production setting should use its own files that are not published anywhere.
 
 ## Todo
 
