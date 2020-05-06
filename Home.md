@@ -13,6 +13,8 @@ Server for the location sharing app [Fimme](https://github.com/michalgerhat/fimm
 * Friends list, friend requests management.
 * Connecting two users and exchanging their coordinates periodically.
 
+
+
 ## Technologies
 
 * The server is a Node.js app.
