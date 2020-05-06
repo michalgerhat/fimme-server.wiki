@@ -9,9 +9,9 @@ Server for the location sharing app [Fimme](https://github.com/michalgerhat/fimm
 
 ## Features
 
-* User registration and login
-* Friends list, friend requests management
-* Connecting two users and exchanging their coordinates periodically
+* User registration and login.
+* Friends list, friend requests management.
+* Connecting two users and exchanging their coordinates periodically.
 
 ## Technologies
 
@@ -23,8 +23,8 @@ Server for the location sharing app [Fimme](https://github.com/michalgerhat/fimm
 
 ## Todo
 
-* User administration console
-* Logging connections history (for analytics - no usernames)
+* User administration console.
+* Logging connections history (for analytics - no usernames).
 * Some timeout mechanism to reestablish connection if interrupted by network change, etc.
-* User and connection management within server.js is not very nice, should be done using ES6 classes
-* Dummy client is somewhat messy, would be better done using React
+* User and connection management within server.js is not very nice, should be done using ES6 classes.
+* Dummy client is somewhat messy, would be better done using React.
