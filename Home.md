@@ -5,7 +5,7 @@ Server for the location sharing app [Fimme](https://github.com/michalgerhat/fimm
 ## Usage
 
 * `npm start` to launch the server.
-* `npm run client` to launch an HTML dummy client for testing.
+* `npm run client` to launch an HTML dummy client for testing. Test logins [here](https://github.com/michalgerhat/fimme-server/blob/master/server/db/users.txt).
 
 ## Features
 
